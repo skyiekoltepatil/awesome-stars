@@ -17,6 +17,7 @@ import datetime as dt
 import json
 import os
 import re
+import ssl
 import sys
 import urllib.error
 import urllib.request
@@ -39,6 +40,21 @@ def parse_next_link(link_header: str | None) -> str | None:
     return None
 
 
+def build_ssl_context() -> ssl.SSLContext:
+    """Use default CA bundle, falling back to /etc/ssl/cert.pem on python.org macOS builds."""
+    paths = ssl.get_default_verify_paths()
+    if paths.cafile or paths.capath:
+        return ssl.create_default_context()
+    for fallback in ("/etc/ssl/cert.pem", "/etc/ssl/certs/ca-certificates.crt"):
+        if Path(fallback).is_file():
+            return ssl.create_default_context(cafile=fallback)
+    try:
+        import certifi  # type: ignore
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context()
+
+
 def fetch_starred(owner: str, token: str | None = None) -> list[dict[str, Any]]:
     url: str | None = f"https://api.github.com/users/{owner}/starred?per_page=100"
     headers = {
@@ -49,11 +65,12 @@ def fetch_starred(owner: str, token: str | None = None) -> list[dict[str, Any]]:
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
+    ssl_ctx = build_ssl_context()
     results: list[dict[str, Any]] = []
     while url:
         req = urllib.request.Request(url, headers=headers)
         try:
-            with urllib.request.urlopen(req, timeout=30) as resp:
+            with urllib.request.urlopen(req, timeout=30, context=ssl_ctx) as resp:
                 page = json.loads(resp.read().decode("utf-8"))
                 for item in page:
                     results.append(normalize_github_repo(item))

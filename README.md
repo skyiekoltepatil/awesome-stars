@@ -2,29 +2,22 @@
 
 A curated, automatically organized catalog of every GitHub repository starred by [@skyiekoltepatil](https://github.com/skyiekoltepatil), with plain-English explanations, metadata, and automatic daily syncing when new repos are starred.
 
-**81 starred repositories** across **9 categories** · Last synced: `2026-12-30`
+**81 starred repositories** across **9 categories** · Last synced: `2026-12-31`
 
 > **Note:** This repo stores an organized list and structured JSON catalog ([`data/catalog.json`](data/catalog.json)) rather than vendoring or submoduling upstream repositories.
 
 ## Contents
 
-- [Recently Auto-Organized](#recently-auto-organized) (1)
 - [AI Coding Agents and Harnesses](#ai-coding-agents-and-harnesses) (9)
 - [Agent Skills, Plugins and Workflows](#agent-skills-plugins-and-workflows) (11)
 - [MCP Servers, Browser, Search and Audit Tools](#mcp-servers-browser-search-and-audit-tools) (6)
 - [Design Systems, Frontend and UI Engineering](#design-systems-frontend-and-ui-engineering) (13)
-- [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (18)
+- [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (19)
 - [Voice, Speech and Desktop AI Assistants](#voice-speech-and-desktop-ai-assistants) (5)
 - [Security, Guardrails and OSINT](#security-guardrails-and-osint) (6)
 - [Desktop, OS and System Utilities](#desktop-os-and-system-utilities) (5)
-- [Learning, Curated Lists and Reference](#learning-curated-lists-and-reference) (8)
+- [Learning, Curated Lists and Reference](#learning-curated-lists-and-reference) (7)
 - [Auto-Sync and Organization](#auto-sync-and-organization)
-
-## Recently Auto-Organized
-
-These newly starred repositories were detected automatically and placed into their best-matching category below. Edit their `explanation` or `category` in `data/catalog.json` (and set `auto_categorized` to `false`) to lock in custom notes.
-
-- [OpenCut-app/editor](https://github.com/OpenCut-app/editor) → **Learning, Curated Lists and Reference** (added `2026-12-29`)
 
 ## AI Coding Agents and Harnesses
 
@@ -37,10 +30,10 @@ These newly starred repositories were detected automatically and placed into the
 | [msitarzewski/agency-agents](https://github.com/msitarzewski/agency-agents) | Library of specialized AI agent personas with distinct roles, processes, and deliverables—spanning frontend engineering, QA, community, and reality-checking. | Shell | 179k | MIT |
 | [openai/codex](https://github.com/openai/codex) | OpenAI's open-source terminal-based coding agent that runs locally to read repositories, edit code, and execute commands. | Rust | 141k | Apache-2.0 |
 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) · [site](https://paperclip.ing) | Open-source app for managing and governing AI agents at work, combining multi-agent orchestration, skills, MCP, and project management workflows. | TypeScript | 126k | MIT |
-| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) · [site](https://freellmapi.co) | Unified `/v1` OpenAI-compatible gateway aggregating 87 free LLM providers and 1,313 free model endpoints with smart routing, failover, and encrypted keys (for personal experimentation). | TypeScript | 70.6k | MIT |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) · [site](https://freellmapi.co) | Unified `/v1` OpenAI-compatible gateway aggregating 87 free LLM providers and 1,313 free model endpoints with smart routing, failover, and encrypted keys (for personal experimentation). | TypeScript | 71.0k | MIT |
 | [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) · [site](https://tinyhumans.ai/openhuman) | Lightweight Rust/Tauri local-first agent harness built for efficiency, designed to run 500+ agents on a $10 VPS with MCP and second-brain support. | Rust | 43.4k | GPL-3.0 |
 | [zai-org/GLM-5](https://github.com/zai-org/GLM-5) · [site](https://z.ai/blog/glm-5.4) | Open-source GLM-5 model family (including GLM-5.4 on the Loop Transformer architecture) built for agentic engineering and long-horizon generalized coding tasks. | — | 7.6k | Apache-2.0 |
-| [vahapogut/antigravity-add-model](https://github.com/vahapogut/antigravity-add-model) · [site](https://ipeclabs.com) | Proxy patch for Google Antigravity that intercepts internal Cloud Code API calls to plug in OpenAI, Claude, Ollama, Gemini, OpenRouter, or custom LLM providers. | TypeScript | 372 | Apache-2.0 |
+| [vahapogut/antigravity-add-model](https://github.com/vahapogut/antigravity-add-model) · [site](https://ipeclabs.com) | Proxy patch for Google Antigravity that intercepts internal Cloud Code API calls to plug in OpenAI, Claude, Ollama, Gemini, OpenRouter, or custom LLM providers. | TypeScript | 377 | Apache-2.0 |
 
 ## Agent Skills, Plugins and Workflows
 
@@ -49,14 +42,14 @@ These newly starred repositories were detected automatically and placed into the
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
 | [obra/superpowers](https://github.com/obra/superpowers) | Opinionated agentic skills framework and structured SDLC methodology covering brainstorming, planning, execution, and subagent-driven development. | Shell | 346k | MIT |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · [site](https://ponytail.dev) | Agent skill that pushes coding agents to think like a pragmatic senior dev—YAGNI, minimal code, and the simplest change that completely solves the problem. | JavaScript | 222k | MIT |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) · [site](https://ponytail.dev) | Agent skill that pushes coding agents to think like a pragmatic senior dev—YAGNI, minimal code, and the simplest change that completely solves the problem. | JavaScript | 223k | MIT |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) · [site](https://claude-mem.ai) | Cross-session persistent memory engine that captures agent actions, compresses them with AI, and injects relevant context back into future sessions across major coding agents. | TypeScript | 125k | Apache-2.0 |
-| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · [site](https://marketing-skills.com) | Collection of marketing skills for Claude Code and other AI agents covering CRO, copywriting, SEO/GEO, analytics, email, and growth engineering. | JavaScript | 69.6k | MIT |
-| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Coding-agent skill that produces concise, ADHD-friendly output so agents stop burying the actual answer in walls of text. | Python | 68.2k | MIT |
-| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) · [site](https://code.claude.com/docs/en/plugins) | Anthropic's official curated directory of high-quality Claude Code plugins, MCP integrations, and skills. | Python | 50.9k | Apache-2.0 |
-| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [site](https://egm.dev) | Open-source plugin from Google for spec-driven software design and multi-agent review across Claude Code, Codex, Gemini, and Antigravity. | Python | 28.7k | Apache-2.0 |
-| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) · [site](https://learnharness.ai) | AI agent harness for learning difficult topics—tracks your reasoning step by step, adapts lessons and practice, and maintains a persistent knowledge graph across sessions. | TypeScript | 19.8k | AGPL-3.0 |
-| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Official Remotion Agent Skills pack (14 skills) covering creation, captions, maps, markup, multimedia, rendering, SaaS integration, Studio, and upgrades. | TypeScript | 10.6k | — |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) · [site](https://marketing-skills.com) | Collection of marketing skills for Claude Code and other AI agents covering CRO, copywriting, SEO/GEO, analytics, email, and growth engineering. | JavaScript | 70.2k | MIT |
+| [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Coding-agent skill that produces concise, ADHD-friendly output so agents stop burying the actual answer in walls of text. | Python | 68.3k | MIT |
+| [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) · [site](https://code.claude.com/docs/en/plugins) | Anthropic's official curated directory of high-quality Claude Code plugins, MCP integrations, and skills. | Python | 51.0k | Apache-2.0 |
+| [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [site](https://egm.dev) | Open-source plugin from Google for spec-driven software design and multi-agent review across Claude Code, Codex, Gemini, and Antigravity. | Python | 28.8k | Apache-2.0 |
+| [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) · [site](https://learnharness.ai) | AI agent harness for learning difficult topics—tracks your reasoning step by step, adapts lessons and practice, and maintains a persistent knowledge graph across sessions. | TypeScript | 19.9k | AGPL-3.0 |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | Official Remotion Agent Skills pack (14 skills) covering creation, captions, maps, markup, multimedia, rendering, SaaS integration, Studio, and upgrades. | TypeScript | 10.7k | Custom |
 | [ChristianDiBratto25/hattip-linkedin-os](https://github.com/ChristianDiBratto25/hattip-linkedin-os) | Local-first LinkedIn strategy and writing system for Claude/Claude Code that interviews founders, builds a content strategy, and helps draft posts. | Python | 211 | MIT |
 | [Vovy-AI/vovy-cli](https://github.com/Vovy-AI/vovy-cli) · [site](https://www.vovy.ai/go) | MCP server and skill pack for Claude Code, Codex, Cursor, Cline, and Windsurf that turns vague requests into reviewable specs and flags destructive edits before running. | TypeScript | 3 | MIT |
 
@@ -67,7 +60,7 @@ These newly starred repositories were detected automatically and placed into the
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) · [site](https://agent-reach.ai) | Single zero-fee CLI that lets AI agents read and search Twitter/X, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu without paid platform API keys. | Python | 131k | MIT |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agentic social search skill that researches topics across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ other recent sources. | Python | 88.9k | MIT |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agentic social search skill that researches topics across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ other recent sources. | Python | 89.1k | MIT |
 | [upstash/context7](https://github.com/upstash/context7) · [site](https://context7.com) | MCP server and platform by Upstash that injects up-to-date, version-specific library documentation and code examples directly into AI agent context. | TypeScript | 67.2k | MIT |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · [site](https://www.npmjs.com/package/@playwright/mcp) | Official Playwright MCP server giving LLMs browser automation via structured accessibility snapshots without relying on screenshots or vision-tuned models. | TypeScript | 41.7k | Apache-2.0 |
 | [activepieces/activepieces](https://github.com/activepieces/activepieces) · [site](https://www.activepieces.com) | Open-source AI workflow automation platform (n8n alternative) bundling roughly 400 MCP servers so AI agents can connect to external apps and automate workflows. | TypeScript | 26.4k | Custom |
@@ -79,13 +72,13 @@ These newly starred repositories were detected automatically and placed into the
 
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
-| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · [site](https://tasteskill.dev) | Art direction, design-taste, and copywriting skills for coding agents enforcing editorial typography, real imagery, and live browser checks instead of generic AI templates. | JavaScript | 135k | MIT |
-| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [site](https://impeccable.style) | Design vocabulary and AI-slop detector for coding agents—steering interfaces with critique, audit, polish, and bolder commands. | Rust | 133k | Apache-2.0 |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) · [site](https://tasteskill.dev) | Art direction, design-taste, and copywriting skills for coding agents enforcing editorial typography, real imagery, and live browser checks instead of generic AI templates. | JavaScript | 136k | MIT |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) · [site](https://impeccable.style) | Design vocabulary and AI-slop detector for coding agents—steering interfaces with critique, audit, polish, and bolder commands. | Rust | 134k | Apache-2.0 |
 | [nexu-io/open-design](https://github.com/nexu-io/open-design) · [site](https://open-design.ai) | Local-first collaborative AI design agent workspace for building prototypes, websites, slides, and motion backed by modular DESIGN.md brand systems and a large skills library. | TypeScript | 114k | Apache-2.0 |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · [site](https://www.usehallmark.com/) | Anti-AI-slop landing page design skill for Claude Code, Cursor, and Codex with curated themes, subject-matched photography, and multi-viewport checks. | CSS | 73.7k | MIT |
-| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Pure-Rust clean-room engine that inspects how any website, app, or game works using real inspection tools so AI agents can help build your own version. | Rust | 57.4k | Apache-2.0 |
-| [heydamir/unslop](https://github.com/heydamir/unslop) | Claude skill focused on transforming generic, vibecoded AI-looking interfaces into deliberate, polished designs with distinct character. | JavaScript | 35.4k | CC-BY-4.0 |
-| [greensock/GSAP](https://github.com/greensock/GSAP) · [site](https://gsap.com) | Industry-standard JavaScript animation library (GreenSock) for high-performance timelines, ScrollTrigger choreography, SVG morphing, and UI motion—now free including every plugin. | JavaScript | 33.4k | — |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) · [site](https://www.usehallmark.com/) | Anti-AI-slop landing page design skill for Claude Code, Cursor, and Codex with curated themes, subject-matched photography, and multi-viewport checks. | CSS | 73.9k | MIT |
+| [storytold/craft-anything](https://github.com/storytold/craft-anything) | Pure-Rust clean-room engine that inspects how any website, app, or game works using real inspection tools so AI agents can help build your own version. | Rust | 57.7k | Apache-2.0 |
+| [heydamir/unslop](https://github.com/heydamir/unslop) | Claude skill focused on transforming generic, vibecoded AI-looking interfaces into deliberate, polished designs with distinct character. | JavaScript | 35.8k | CC-BY-4.0 |
+| [greensock/GSAP](https://github.com/greensock/GSAP) · [site](https://gsap.com) | Industry-standard JavaScript animation library (GreenSock) for high-performance timelines, ScrollTrigger choreography, SVG morphing, and UI motion—now free including every plugin. | JavaScript | 33.5k | — |
 | [emmabostian/developer-portfolios](https://github.com/emmabostian/developer-portfolios) | Community-curated directory of developer portfolio websites for layout, visual, and personal-branding inspiration. | Python | 28.1k | — |
 | [nateherkai/scroll-craft](https://github.com/nateherkai/scroll-craft) | Agent skill and Claude Code plugin for building layered, scroll-driven landing pages and scrollytelling sites with typography, accessibility, and motion discipline. | JavaScript | 6.8k | MIT |
 | [Manavarya09/design-extract](https://github.com/Manavarya09/design-extract) · [site](https://www.designlang.app) | One-command design-system extractor emitting DTCG tokens, Tailwind v4, Figma variables, shadcn/ui, SwiftUI/Compose/Flutter targets, WCAG audits, and an MCP server. | JavaScript | 5.4k | MIT |
@@ -100,21 +93,22 @@ These newly starred repositories were detected automatically and placed into the
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
 | [Comfy-Org/ComfyUI](https://github.com/Comfy-Org/ComfyUI) · [site](https://www.comfy.org/) | Modular open-source node-based GUI, API, and local inference backend for AI image, video, and audio diffusion workflows. | Python | 154k | GPL-3.0 |
-| [mrdoob/three.js](https://github.com/mrdoob/three.js) · [site](https://threejs.org/) | Core WebGL/WebGPU JavaScript 3D graphics library for interactive scenes, custom shaders, and spatial product showcases in the browser. | JavaScript | 123k | MIT |
+| [mrdoob/three.js](https://github.com/mrdoob/three.js) · [site](https://threejs.org/) | Core WebGL/WebGPU JavaScript 3D graphics library for interactive scenes, custom shaders, and spatial product showcases in the browser. | JavaScript | 124k | MIT |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [site](https://hyperframes.studio) | Open-source HTML-to-MP4 video engine and desktop Studio app by HeyGen for writing seekable HTML/CSS/GSAP/Three.js animations and rendering deterministic videos via coding agents. | TypeScript | 117k | Apache-2.0 |
-| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [site](https://openmontage.video/) | Open-source agentic video production pipeline that turns plain-language prompts into full videos—covering scripting, animation, voiceovers, editing, and rendering. | Python | 92.0k | AGPL-3.0 |
-| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [site](https://remotion.dev) | Foundational React framework for programmatic videos, data-driven animations, and automated media pipelines using web tech (includes remote MCP at remotion.dev/mcp; company license applies above size limits). | TypeScript | 82.5k | Custom |
-| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) · [site](https://www.mcp-for-blender.com/) | Community Model Context Protocol (MCP) bridge letting LLMs control Blender 3D via Python scripts, scene inspection, and asset workflows (GPL-3.0). | Python | 42.6k | GPL-3.0 |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [site](https://lemomo-ai.github.io/lemo-opuscar/) | Programmable filmmaking style toolbox offering 99 code-built cinematic styles without generative video models (CC BY-NC 4.0 for docs/skill). | JavaScript | 34.6k | Custom |
-| [jub0t/Concat](https://github.com/jub0t/Concat) · [site](https://concatapp.com) | Offline-first open-source CapCut alternative written in Rust with FFmpeg and built-in MCP support for automated video editing and voice workflows. | Rust | 30.6k | AGPL-3.0 |
+| [OpenCut-app/editor](https://github.com/OpenCut-app/editor) · [site](https://opencut.app) | A free, MIT-licensed video editor for web, desktop, and mobile with a Rust core, being rewritten as a plugin-first editor with an API, MCP server, and headless rendering. | TypeScript | 101k | MIT |
+| [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [site](https://openmontage.video/) | Open-source agentic video production pipeline that turns plain-language prompts into full videos—covering scripting, animation, voiceovers, editing, and rendering. | Python | 92.1k | AGPL-3.0 |
+| [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [site](https://remotion.dev) | Foundational React framework for programmatic videos, data-driven animations, and automated media pipelines using web tech (includes remote MCP at remotion.dev/mcp; company license applies above size limits). | TypeScript | 82.7k | Custom |
+| [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) · [site](https://www.mcp-for-blender.com/) | Community Model Context Protocol (MCP) bridge letting LLMs control Blender 3D via Python scripts, scene inspection, and asset workflows (GPL-3.0). | Python | 42.8k | GPL-3.0 |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [site](https://lemomo-ai.github.io/lemo-opuscar/) | Programmable filmmaking style toolbox offering 99 code-built cinematic styles without generative video models (CC BY-NC 4.0 for docs/skill). | JavaScript | 34.8k | Custom |
+| [jub0t/Concat](https://github.com/jub0t/Concat) · [site](https://concatapp.com) | Offline-first open-source CapCut alternative written in Rust with FFmpeg and built-in MCP support for automated video editing and voice workflows. | Rust | 30.9k | AGPL-3.0 |
 | [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) · [site](https://getopenscreen.com/) | Free, GPU-accelerated open-source screen recorder and product demo studio (Screen Studio alternative) with motion blur, annotations, zero watermarks, and 7 agent plugin skills. | TypeScript | 10.3k | MIT |
 | [feitangyuan/onetake](https://github.com/feitangyuan/onetake) · [site](https://onetakemotion.com) | Continuous-camera product launch film engine for coding agents using spring physics, motion blur, and reactive sound with zero hard cuts (PolyForm Noncommercial 1.0.0). | Python | 5.4k | Custom |
-| [Bndrwe/bob](https://github.com/Bndrwe/bob) · [site](https://github.com/bndrwe/bob/releases/latest) | Tiny (~1.2 MB), zero-dependency 3D modeling, lighting, and CPU path-tracing engine built for AI agents to script geometry, inspect feedback checks, and export assets. | Python | 5.1k | MIT |
+| [Bndrwe/bob](https://github.com/Bndrwe/bob) · [site](https://github.com/bndrwe/bob/releases/latest) | Tiny (~1.2 MB), zero-dependency 3D modeling, lighting, and CPU path-tracing engine built for AI agents to script geometry, inspect feedback checks, and export assets. | Python | 5.3k | MIT |
 | [Vincentwei1021/anything2explainer](https://github.com/Vincentwei1021/anything2explainer) | Agent skill turning any topic, article, or document into a narrated black-canvas Remotion explainer video with TTS voiceover, subtitles, and chapter progress bars (PolyForm Noncommercial 1.0.0). | TypeScript | 4.4k | Custom |
 | [alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion) · [site](https://www.huasheng.ai/skills/huashu-motion/) | Agent skill that turns coding agents into a motion director—planning storyboards, writing code-driven launch films with music, and letting you click any frame to edit it. | JavaScript | 4.0k | MIT |
 | [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) | Collection of 7 installable AI image-generation skills for GPT Image 2.6 (animated portrait stickers, cinematic posters, book cinema, red-packet covers, pet portraits, social graphics, and covers; docs mainly in Chinese with English README). | Python | 2.9k | MIT |
-| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP server rewritten in Rust (PyO3) delivering ~20x faster tool calls for AI-driven 3D modeling and rendering. | Rust | 1.8k | Apache-2.0 |
-| [UnrealEngine/UnrealEngine](https://github.com/UnrealEngine/UnrealEngine) · [site](https://www.unrealengine.com) | Official Epic Games Unreal Engine C++ source code repository (requires agreeing to the Unreal Engine EULA, including royalty/seat terms where applicable). | C++ | 301 | Custom |
+| [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) | Blender MCP server rewritten in Rust (PyO3) delivering ~20x faster tool calls for AI-driven 3D modeling and rendering. | Rust | 1.9k | Apache-2.0 |
+| [UnrealEngine/UnrealEngine](https://github.com/UnrealEngine/UnrealEngine) · [site](https://www.unrealengine.com) | Official Epic Games Unreal Engine C++ source code repository (requires agreeing to the Unreal Engine EULA, including royalty/seat terms where applicable). | C++ | 307 | Custom |
 | [meshy-dev/meshy-3d-agent](https://github.com/meshy-dev/meshy-3d-agent) | Official AI agent skills for the Meshy AI 3D generation platform supporting text-to-3D and image-to-3D workflows in Claude Code and Cursor. | JavaScript | 187 | MIT |
 | [effectcraft-app/effectcraft](https://github.com/effectcraft-app/effectcraft) | Download repository for EffectCraft, an open-source After Effects alternative written in pure Rust with keyframes, 306 effects, expressions, and 3D cameras/lights. | Rust | 19 | Apache-2.0 |
 
@@ -124,10 +118,10 @@ These newly starred repositories were detected automatically and placed into the
 
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · [site](https://voicestudio.sh) | Open-source, fully local ElevenLabs alternative supporting voice cloning, voice design, video dubbing, dictation, transcription, and audiobooks across 646 languages. | Python | 138k | AGPL-3.0 |
-| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) · [site](https://voicebox.sh) | Open-source AI voice studio for local voice cloning, dictation, and speech creation powered by MLX/CUDA, Qwen3-TTS, and Whisper. | Python | 64.1k | MIT |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · [site](https://freefall.run) | Open-source macOS voice-and-screen computer-use agent (Skydive alternative) that talks and clicks with any LLM provider and MCP. | Python | 47.4k | MIT |
-| [cjpais/Handy](https://github.com/cjpais/Handy) · [site](https://handy.computer) | Free, open-source, extensible cross-platform speech-to-text desktop app (Tauri v2 / Rust) that runs completely offline. | Rust | 44.3k | MIT |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) · [site](https://voicestudio.sh) | Open-source, fully local ElevenLabs alternative supporting voice cloning, voice design, video dubbing, dictation, transcription, and audiobooks across 646 languages. | Python | 139k | AGPL-3.0 |
+| [jamiepine/voicebox](https://github.com/jamiepine/voicebox) · [site](https://voicebox.sh) | Open-source AI voice studio for local voice cloning, dictation, and speech creation powered by MLX/CUDA, Qwen3-TTS, and Whisper. | Python | 64.2k | MIT |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) · [site](https://freefall.run) | Open-source macOS voice-and-screen computer-use agent (Skydive alternative) that talks and clicks with any LLM provider and MCP. | Python | 47.9k | MIT |
+| [cjpais/Handy](https://github.com/cjpais/Handy) · [site](https://handy.computer) | Free, open-source, extensible cross-platform speech-to-text desktop app (Tauri v2 / Rust) that runs completely offline. | Rust | 44.4k | MIT |
 | [SaarthurR/atticus-mac](https://github.com/SaarthurR/atticus-mac) · [site](https://saarthurr.github.io/atticus-mac/) | Free macOS menubar voice assistant requiring no API key—hold `Control+Option+Space` to talk; remembers preferences and learns shortcuts. | Python | 1.0k | MIT |
 
 ## Security, Guardrails and OSINT
@@ -137,9 +131,9 @@ These newly starred repositories were detected automatically and placed into the
 | Repository | Explanation | Language | Stars | License |
 | --- | --- | :---: | :---: | :---: |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) · [site](https://sherlockproject.org) | Classic Python OSINT CLI that searches hundreds of social networks to hunt down accounts matching a given username. | Python | 125k | MIT |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare's coding-agent skill for multi-phase security audits producing independently verified, machine-readable findings. | JavaScript | 91.3k | MIT |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare's coding-agent skill for multi-phase security audits producing independently verified, machine-readable findings. | JavaScript | 91.4k | MIT |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · [site](https://pentagi.com) | Self-hosted autonomous multi-agent system in Go/React designed to plan and execute complex penetration-testing tasks. | Go | 37.3k | MIT |
-| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [site](https://docs.nvidia.com/skills/scanning-agent-skills) | NVIDIA's security scanner for AI agent skills—detects vulnerabilities, malicious patterns, prompt injection, data exfiltration, and supply-chain risks before installing skills. | Python | 31.2k | Apache-2.0 |
+| [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [site](https://docs.nvidia.com/skills/scanning-agent-skills) | NVIDIA's security scanner for AI agent skills—detects vulnerabilities, malicious patterns, prompt injection, data exfiltration, and supply-chain risks before installing skills. | Python | 31.3k | Apache-2.0 |
 | [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) · [site](https://ccsafetynet.com) | Guardrail hook that intercepts destructive Git/filesystem commands and sensitive-file reads before AI agents execute them across Claude Code, Codex, Cursor, Antigravity CLI, and 14+ more tools. | TypeScript | 2.3k | MIT |
 | [ipinfo/cli](https://github.com/ipinfo/cli) · [site](https://ipinfo.io/) | Official Go command-line client for the IPinfo API covering IP geolocation, ASN, and network metadata lookups. | Go | 2.3k | Apache-2.0 |
 
@@ -151,7 +145,7 @@ These newly starred repositories were detected automatically and placed into the
 | --- | --- | :---: | :---: | :---: |
 | [tw93/Mole](https://github.com/tw93/Mole) · [site](https://mole.fit) | Open-source Mac and Windows system cleaner, app uninstaller, and disk analyzer offering both a fast CLI and native desktop apps. | Shell | 79.5k | GPL-3.0 |
 | [Crosstalk-Solutions/project-nomad](https://github.com/Crosstalk-Solutions/project-nomad) · [site](https://www.projectnomad.us) | Offline-first self-hosted knowledge and education server bundling Wikipedia, books, courses, maps, and optional local AI with no internet required. | TypeScript | 46.4k | Apache-2.0 |
-| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) · [site](https://twindesk.org) | Open-source cross-device workspace sharing screens, apps, files, clipboard, calls, texts, notifications, mouse, and keyboard across Mac, Windows, Linux, Android, iOS/iPadOS, and Web without an account or cloud. | JavaScript | 8.5k | GPL-3.0 |
+| [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) · [site](https://twindesk.org) | Open-source cross-device workspace sharing screens, apps, files, clipboard, calls, texts, notifications, mouse, and keyboard across Mac, Windows, Linux, Android, iOS/iPadOS, and Web without an account or cloud. | JavaScript | 8.6k | GPL-3.0 |
 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) · [site](https://reims.dev) | Portable GPU-accelerated macOS virtual-machine launcher for x86 Windows built with Go, Wails, QEMU, WHPX, and Vulkan. | Go | 6.0k | Apache-2.0 |
 | [gauthierpiarrette/highball](https://github.com/gauthierpiarrette/highball) · [site](https://gethighball.com/) | Free, open-source macOS app (Whisky alternative) for running Windows games on Apple Silicon via Wine/D3DMetal/DXVK with a community compatibility database. | Swift | 2.6k | GPL-3.0 |
 
@@ -163,12 +157,11 @@ These newly starred repositories were detected automatically and placed into the
 | --- | --- | :---: | :---: | :---: |
 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) · [site](https://thealgorithms.github.io/Python/) | Community-maintained repository implementing classic computer-science algorithms and data structures in Python for learning and interview prep. | Python | 227k | MIT |
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · [site](https://free-for.dev/) | Large community directory of SaaS, PaaS, and IaaS products offering generous free tiers for developers and DevOps engineers. | HTML | 147k | — |
-| [OpenCut-app/editor](https://github.com/OpenCut-app/editor) · [site](https://opencut.app) | The open-source CapCut alternative. | TypeScript | 101k | MIT |
 | [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) · [site](http://git.io/sheet) | Concise reference list of lesser-known Git and GitHub features, shortcuts, and workflow tricks. | — | 61.3k | MIT |
 | [academic/awesome-datascience](https://github.com/academic/awesome-datascience) | Awesome-list roadmap of data science, machine learning, analytics, and deep learning learning resources and tools. | — | 30.4k | MIT |
 | [TheAlgorithms/TheAlgorithms.github.io](https://github.com/TheAlgorithms/TheAlgorithms.github.io) · [site](https://thealgorithms.github.io/index-old.html) *(archived)* | Archived legacy website repo for The Algorithms (replaced by `the-algorithms.com`). | HTML | 1.2k | MIT |
 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | Official Git registry index backing Rust's `crates.io` package ecosystem. | Tcl | 771 | — |
-| [Aadiii00/hackathon-tools](https://github.com/Aadiii00/hackathon-tools) | Curated list of 80+ free-tier hackathon tools covering AI IDEs, UI generators, full-stack backends, auth/DBs, APIs, hosting, pitch decks, and student perks. | — | 634 | — |
+| [Aadiii00/hackathon-tools](https://github.com/Aadiii00/hackathon-tools) | Curated list of 80+ free-tier hackathon tools covering AI IDEs, UI generators, full-stack backends, auth/DBs, APIs, hosting, pitch decks, and student perks. | — | 636 | — |
 
 <details>
 <summary><strong>Previously Starred (1)</strong></summary>

@@ -245,7 +245,7 @@
       "explanation": "Curated list of 80+ free-tier hackathon tools covering AI IDEs, UI generators, full-stack backends, auth/DBs, APIs, hosting, pitch decks, and student perks.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "academic/awesome-datascience": {
       "full_name": "academic/awesome-datascience",
@@ -273,7 +273,7 @@
       "explanation": "Awesome-list roadmap of data science, machine learning, analytics, and deep learning learning resources and tools.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "activepieces/activepieces": {
       "full_name": "activepieces/activepieces",
@@ -304,7 +304,7 @@
       "explanation": "Open-source AI workflow automation platform (n8n alternative) bundling roughly 400 MCP servers so AI agents can connect to external apps and automate workflows.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "affaan-m/ECC": {
       "full_name": "affaan-m/ECC",
@@ -330,7 +330,7 @@
       "explanation": "Agent harness performance optimization system bundling skills, instincts, memory, security, and research-first workflows for Claude Code, Codex, OpenCode, and Cursor.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "AgriciDaniel/jev-seo": {
       "full_name": "AgriciDaniel/jev-seo",
@@ -347,7 +347,7 @@
       "explanation": "Python tool that runs a live SEO audit on any website from a single homepage URL and outputs PDF, XLSX, and Markdown reports.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "ahujasid/mcp-for-blender": {
       "full_name": "ahujasid/mcp-for-blender",
@@ -376,7 +376,7 @@
       "explanation": "Community Model Context Protocol (MCP) bridge letting LLMs control Blender 3D via Python scripts, scene inspection, and asset workflows (GPL-3.0).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "alchaincyf/huashu-motion": {
       "full_name": "alchaincyf/huashu-motion",
@@ -407,7 +407,7 @@
       "explanation": "Agent skill that turns coding agents into a motion director—planning storyboards, writing code-driven launch films with music, and letting you click any frame to edit it.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "amosblomqvist/learnharness": {
       "full_name": "amosblomqvist/learnharness",
@@ -424,7 +424,7 @@
       "explanation": "AI agent harness for learning difficult topics—tracks your reasoning step by step, adapts lessons and practice, and maintains a persistent knowledge graph across sessions.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "anthropics/claude-plugins-official": {
       "full_name": "anthropics/claude-plugins-official",
@@ -445,7 +445,7 @@
       "explanation": "Anthropic's official curated directory of high-quality Claude Code plugins, MCP integrations, and skills.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Atomicx7/Duo-animation": {
       "full_name": "Atomicx7/Duo-animation",
@@ -462,7 +462,7 @@
       "explanation": "Android Kotlin/Jetpack Compose demo recreating an iPhone Duo hinge-fold glass animation using an AGSL `RuntimeShader`, perspective blur, and rotation-vector calibration.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "ayghri/i-have-adhd": {
       "full_name": "ayghri/i-have-adhd",
@@ -486,7 +486,7 @@
       "explanation": "Coding-agent skill that produces concise, ADHD-friendly output so agents stop burying the actual answer in walls of text.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "beydemirfurkan/awesome-github-profile": {
       "full_name": "beydemirfurkan/awesome-github-profile",
@@ -519,7 +519,7 @@
       "explanation": "Curated pack of 32 design-led GitHub profile README templates across 13 categories, each labeled by its maintenance cost (pure markdown, SVG, or GitHub Action).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Bndrwe/bob": {
       "full_name": "Bndrwe/bob",
@@ -547,7 +547,7 @@
       "explanation": "Tiny (~1.2 MB), zero-dependency 3D modeling, lighting, and CPU path-tracing engine built for AI agents to script geometry, inspect feedback checks, and export assets.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "ChristianDiBratto25/hattip-linkedin-os": {
       "full_name": "ChristianDiBratto25/hattip-linkedin-os",
@@ -564,7 +564,7 @@
       "explanation": "Local-first LinkedIn strategy and writing system for Claude/Claude Code that interviews founders, builds a content strategy, and helps draft posts.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "cjpais/Handy": {
       "full_name": "cjpais/Handy",
@@ -586,7 +586,7 @@
       "explanation": "Free, open-source, extensible cross-platform speech-to-text desktop app (Tauri v2 / Rust) that runs completely offline.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "cloudflare/security-audit-skill": {
       "full_name": "cloudflare/security-audit-skill",
@@ -603,7 +603,7 @@
       "explanation": "Cloudflare's coding-agent skill for multi-phase security audits producing independently verified, machine-readable findings.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Comfy-Org/ComfyUI": {
       "full_name": "Comfy-Org/ComfyUI",
@@ -627,7 +627,7 @@
       "explanation": "Modular open-source node-based GUI, API, and local inference backend for AI image, video, and audio diffusion workflows.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "coreyhaines31/marketingskills": {
       "full_name": "coreyhaines31/marketingskills",
@@ -665,7 +665,7 @@
       "explanation": "Collection of marketing skills for Claude Code and other AI agents covering CRO, copywriting, SEO/GEO, analytics, email, and growth engineering.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Crosstalk-Solutions/project-nomad": {
       "full_name": "Crosstalk-Solutions/project-nomad",
@@ -682,7 +682,7 @@
       "explanation": "Offline-first self-hosted knowledge and education server bundling Wikipedia, books, courses, maps, and optional local AI with no internet required.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "debpalash/VoiceStudio": {
       "full_name": "debpalash/VoiceStudio",
@@ -719,7 +719,7 @@
       "explanation": "Open-source, fully local ElevenLabs alternative supporting voice cloning, voice design, video dubbing, dictation, transcription, and audiobooks across 646 languages.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "deepseek-ai/deepseek-harness": {
       "full_name": "deepseek-ai/deepseek-harness",
@@ -741,7 +741,7 @@
       "explanation": "DeepSeek AI's open-source agent harness (`dsh`) built on Cordis with an everything-is-a-plugin architecture and a local web UI (in developer preview).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "DietrichGebert/ponytail": {
       "full_name": "DietrichGebert/ponytail",
@@ -769,7 +769,7 @@
       "explanation": "Agent skill that pushes coding agents to think like a pragmatic senior dev—YAGNI, minimal code, and the simplest change that completely solves the problem.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "effectcraft-app/effectcraft": {
       "full_name": "effectcraft-app/effectcraft",
@@ -793,7 +793,7 @@
       "explanation": "Download repository for EffectCraft, an open-source After Effects alternative written in pure Rust with keyframes, 306 effects, expressions, and 3D cameras/lights.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "EL4CTEO/fast-anything": {
       "full_name": "EL4CTEO/fast-anything",
@@ -831,7 +831,7 @@
       "explanation": "Fast Anything is an open-source (MIT or Apache-2.0) CLI profiler and code optimizer that benchmarks a command you run, tries changes in a private project copy, and surfaces the winning diff as an MCP server and Claude Code/Codex plugin for AI coding agents.",
       "added_at": "2026-12-31",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "EL4CTEO/rust-blender-mcp": {
       "full_name": "EL4CTEO/rust-blender-mcp",
@@ -864,7 +864,7 @@
       "explanation": "Blender MCP server rewritten in Rust (PyO3) delivering ~20x faster tool calls for AI-driven 3D modeling and rendering.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "emmabostian/developer-portfolios": {
       "full_name": "emmabostian/developer-portfolios",
@@ -881,7 +881,7 @@
       "explanation": "Community-curated directory of developer portfolio websites for layout, visual, and personal-branding inspiration.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "feitangyuan/onetake": {
       "full_name": "feitangyuan/onetake",
@@ -906,7 +906,7 @@
       "explanation": "Continuous-camera product launch film engine for coding agents using spring physics, motion blur, and reactive sound with zero hard cuts (PolyForm Noncommercial 1.0.0).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "gauthierpiarrette/highball": {
       "full_name": "gauthierpiarrette/highball",
@@ -942,7 +942,7 @@
       "explanation": "Free, open-source macOS app (Whisky alternative) for running Windows games on Apple Silicon via Wine/D3DMetal/DXVK with a community compatibility database.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "getopenscreen/openscreen": {
       "full_name": "getopenscreen/openscreen",
@@ -978,7 +978,7 @@
       "explanation": "Free, GPU-accelerated open-source screen recorder and product demo studio (Screen Studio alternative) with motion blur, annotations, zero watermarks, and 7 agent plugin skills.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "google/elephant-goldfish-model": {
       "full_name": "google/elephant-goldfish-model",
@@ -1012,7 +1012,7 @@
       "explanation": "Open-source plugin from Google for spec-driven software design and multi-agent review across Claude Code, Codex, Gemini, and Antigravity.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "greensock/GSAP": {
       "full_name": "greensock/GSAP",
@@ -1041,7 +1041,7 @@
       "explanation": "Industry-standard JavaScript animation library (GreenSock) for high-performance timelines, ScrollTrigger choreography, SVG morphing, and UI motion—now free including every plugin.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "h4ckf0r0day/obscura": {
       "full_name": "h4ckf0r0day/obscura",
@@ -1068,7 +1068,7 @@
       "explanation": "Open-source (Apache-2.0) Rust headless browser engine for AI agents and web scraping that executes JS via V8, exposes a CDP endpoint for Puppeteer/Playwright, and renders screenshots/PDFs natively without Chromium.",
       "added_at": "2026-12-31",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "heydamir/unslop": {
       "full_name": "heydamir/unslop",
@@ -1085,7 +1085,7 @@
       "explanation": "Claude skill focused on transforming generic, vibecoded AI-looking interfaces into deliberate, polished designs with distinct character.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "heygen-com/hyperframes": {
       "full_name": "heygen-com/hyperframes",
@@ -1123,7 +1123,7 @@
       "explanation": "Open-source HTML-to-MP4 video engine and desktop Studio app by HeyGen for writing seekable HTML/CSS/GSAP/Three.js animations and rendering deterministic videos via coding agents.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "InukaAsith/TwinDesk": {
       "full_name": "InukaAsith/TwinDesk",
@@ -1161,7 +1161,7 @@
       "explanation": "Open-source cross-device workspace sharing screens, apps, files, clipboard, calls, texts, notifications, mouse, and keyboard across Mac, Windows, Linux, Android, iOS/iPadOS, and Web without an account or cloud.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "ipinfo/cli": {
       "full_name": "ipinfo/cli",
@@ -1186,7 +1186,7 @@
       "explanation": "Official Go command-line client for the IPinfo API covering IP geolocation, ASN, and network metadata lookups.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "jamiepine/voicebox": {
       "full_name": "jamiepine/voicebox",
@@ -1212,7 +1212,7 @@
       "explanation": "Open-source AI voice studio for local voice cloning, dictation, and speech creation powered by MLX/CUDA, Qwen3-TTS, and Whisper.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Josephbadigar/sitepeel": {
       "full_name": "Josephbadigar/sitepeel",
@@ -1245,7 +1245,7 @@
       "explanation": "MCP server and plugin for Claude Code/Codex that extracts a website's `DESIGN.md`, clone prompt, fonts, colors, and assets for coding agents.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "jub0t/Concat": {
       "full_name": "jub0t/Concat",
@@ -1278,7 +1278,7 @@
       "explanation": "Offline-first open-source CapCut alternative written in Rust with FFmpeg and built-in MCP support for automated video editing and voice workflows.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "kalil0321/reverse-api-engineer": {
       "full_name": "kalil0321/reverse-api-engineer",
@@ -1295,7 +1295,7 @@
       "explanation": "reverse-api-engineer (rae) is a locally run, MIT-licensed Python tool that reverse-engineers any website into a typed API client by capturing its page requests and generating a verifiable language client — it works with Claude Code, Codex, Cursor and OpenCode, offers Chinese docs, and hides recognized credentials from models by default.",
       "added_at": "2026-12-31",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "kenryu42/cc-safety-net": {
       "full_name": "kenryu42/cc-safety-net",
@@ -1333,7 +1333,7 @@
       "explanation": "Guardrail hook that intercepts destructive Git/filesystem commands and sensitive-file reads before AI agents execute them across Claude Code, Codex, Cursor, Antigravity CLI, and 14+ more tools.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "lemomo-ai/lemo-opuscar": {
       "full_name": "lemomo-ai/lemo-opuscar",
@@ -1371,7 +1371,7 @@
       "explanation": "Programmable filmmaking style toolbox offering 99 code-built cinematic styles without generative video models (CC BY-NC 4.0 for docs/skill).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Leonxlnx/taste-skill": {
       "full_name": "Leonxlnx/taste-skill",
@@ -1400,7 +1400,7 @@
       "explanation": "Art direction, design-taste, and copywriting skills for coding agents enforcing editorial typography, real imagery, and live browser checks instead of generic AI templates.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Manavarya09/design-extract": {
       "full_name": "Manavarya09/design-extract",
@@ -1438,7 +1438,7 @@
       "explanation": "One-command design-system extractor emitting DTCG tokens, Tailwind v4, Figma variables, shadcn/ui, SwiftUI/Compose/Flutter targets, WCAG audits, and an MCP server.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "meshy-dev/meshy-3d-agent": {
       "full_name": "meshy-dev/meshy-3d-agent",
@@ -1466,7 +1466,7 @@
       "explanation": "Official AI agent skills for the Meshy AI 3D generation platform supporting text-to-3D and image-to-3D workflows in Claude Code and Cursor.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "microsoft/playwright-mcp": {
       "full_name": "microsoft/playwright-mcp",
@@ -1486,7 +1486,7 @@
       "explanation": "Official Playwright MCP server giving LLMs browser automation via structured accessibility snapshots without relying on screenshots or vision-tuned models.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "mrdoob/three.js": {
       "full_name": "mrdoob/three.js",
@@ -1516,7 +1516,7 @@
       "explanation": "Core WebGL/WebGPU JavaScript 3D graphics library for interactive scenes, custom shaders, and spatial product showcases in the browser.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "msitarzewski/agency-agents": {
       "full_name": "msitarzewski/agency-agents",
@@ -1533,7 +1533,7 @@
       "explanation": "Library of specialized AI agent personas with distinct roles, processes, and deliverables—spanning frontend engineering, QA, community, and reality-checking.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "mvanhorn/last30days-skill": {
       "full_name": "mvanhorn/last30days-skill",
@@ -1571,7 +1571,7 @@
       "explanation": "Agentic social search skill that researches topics across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ other recent sources.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "nateherkai/scroll-craft": {
       "full_name": "nateherkai/scroll-craft",
@@ -1604,7 +1604,7 @@
       "explanation": "Agent skill and Claude Code plugin for building layered, scroll-driven landing pages and scrollytelling sites with typography, accessibility, and motion discipline.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "nexu-io/open-design": {
       "full_name": "nexu-io/open-design",
@@ -1642,7 +1642,7 @@
       "explanation": "Local-first collaborative AI design agent workspace for building prototypes, websites, slides, and motion backed by modular DESIGN.md brand systems and a large skills library.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Nutlope/hallmark": {
       "full_name": "Nutlope/hallmark",
@@ -1659,7 +1659,7 @@
       "explanation": "Anti-AI-slop landing page design skill for Claude Code, Cursor, and Codex with curated themes, subject-matched photography, and multi-viewport checks.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "NVIDIA/SkillSpector": {
       "full_name": "NVIDIA/SkillSpector",
@@ -1688,7 +1688,7 @@
       "explanation": "NVIDIA's security scanner for AI agent skills—detects vulnerabilities, malicious patterns, prompt injection, data exfiltration, and supply-chain risks before installing skills.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Nwflower/Reims-Go": {
       "full_name": "Nwflower/Reims-Go",
@@ -1716,7 +1716,7 @@
       "explanation": "Portable GPU-accelerated macOS virtual-machine launcher for x86 Windows built with Go, Wails, QEMU, WHPX, and Vulkan.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "obra/superpowers": {
       "full_name": "obra/superpowers",
@@ -1742,7 +1742,7 @@
       "explanation": "Opinionated agentic skills framework and structured SDLC methodology covering brainstorming, planning, execution, and subagent-driven development.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "openai/codex": {
       "full_name": "openai/codex",
@@ -1759,7 +1759,7 @@
       "explanation": "OpenAI's open-source terminal-based coding agent that runs locally to read repositories, edit code, and execute commands.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "OpenCut-app/editor": {
       "full_name": "OpenCut-app/editor",
@@ -1780,7 +1780,7 @@
       "explanation": "A free, MIT-licensed video editor for web, desktop, and mobile with a Rust core, being rewritten as a plugin-first editor with an API, MCP server, and headless rendering.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "OpenCut-app/OpenCut": {
       "full_name": "OpenCut-app/OpenCut",
@@ -1838,7 +1838,7 @@
       "explanation": "Open-source agentic video production pipeline that turns plain-language prompts into full videos—covering scripting, animation, voiceovers, editing, and rendering.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Panniantong/Agent-Reach": {
       "full_name": "Panniantong/Agent-Reach",
@@ -1873,7 +1873,7 @@
       "explanation": "Single zero-fee CLI that lets AI agents read and search Twitter/X, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu without paid platform API keys.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "paperclipai/paperclip": {
       "full_name": "paperclipai/paperclip",
@@ -1911,7 +1911,7 @@
       "explanation": "Open-source app for managing and governing AI agents at work, combining multi-agent orchestration, skills, MCP, and project management workflows.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "pbakaus/impeccable": {
       "full_name": "pbakaus/impeccable",
@@ -1934,7 +1934,7 @@
       "explanation": "Design vocabulary and AI-slop detector for coding agents—steering interfaces with critique, audit, polish, and bolder commands.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "remotion-dev/remotion": {
       "full_name": "remotion-dev/remotion",
@@ -1955,7 +1955,7 @@
       "explanation": "Foundational React framework for programmatic videos, data-driven animations, and automated media pipelines using web tech (includes remote MCP at remotion.dev/mcp; company license applies above size limits).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "remotion-dev/skills": {
       "full_name": "remotion-dev/skills",
@@ -1972,7 +1972,7 @@
       "explanation": "Official Remotion Agent Skills pack (14 skills) covering creation, captions, maps, markup, multimedia, rendering, SaaS integration, Studio, and upgrades.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "ripienaar/free-for-dev": {
       "full_name": "ripienaar/free-for-dev",
@@ -1992,7 +1992,7 @@
       "explanation": "Large community directory of SaaS, PaaS, and IaaS products offering generous free tiers for developers and DevOps engineers.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "rust-lang/crates.io-index": {
       "full_name": "rust-lang/crates.io-index",
@@ -2009,7 +2009,7 @@
       "explanation": "Official Git registry index backing Rust's `crates.io` package ecosystem.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "SaarthurR/atticus-mac": {
       "full_name": "SaarthurR/atticus-mac",
@@ -2036,7 +2036,7 @@
       "explanation": "Free macOS menubar voice assistant requiring no API key—hold `Control+Option+Space` to talk; remembers preferences and learns shortcuts.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "sherlock-project/sherlock": {
       "full_name": "sherlock-project/sherlock",
@@ -2070,7 +2070,7 @@
       "explanation": "Classic Python OSINT CLI that searches hundreds of social networks to hunt down accounts matching a given username.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "storytold/craft-anything": {
       "full_name": "storytold/craft-anything",
@@ -2087,7 +2087,7 @@
       "explanation": "Pure-Rust clean-room engine that inspects how any website, app, or game works using real inspection tools so AI agents can help build your own version.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "tashfeenahmed/freellmapi": {
       "full_name": "tashfeenahmed/freellmapi",
@@ -2104,7 +2104,7 @@
       "explanation": "Unified `/v1` OpenAI-compatible gateway aggregating 87 free LLM providers and 1,313 free model endpoints with smart routing, failover, and encrypted keys (for personal experimentation).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "TheAlgorithms/Python": {
       "full_name": "TheAlgorithms/Python",
@@ -2136,7 +2136,7 @@
       "explanation": "Community-maintained repository implementing classic computer-science algorithms and data structures in Python for learning and interview prep.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "TheAlgorithms/TheAlgorithms.github.io": {
       "full_name": "TheAlgorithms/TheAlgorithms.github.io",
@@ -2153,7 +2153,7 @@
       "explanation": "Archived legacy website repo for The Algorithms (replaced by `the-algorithms.com`).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "thedotmack/claude-mem": {
       "full_name": "thedotmack/claude-mem",
@@ -2191,7 +2191,7 @@
       "explanation": "Cross-session persistent memory engine that captures agent actions, compresses them with AI, and injects relevant context back into future sessions across major coding agents.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "tiimgreen/github-cheat-sheet": {
       "full_name": "tiimgreen/github-cheat-sheet",
@@ -2214,7 +2214,7 @@
       "explanation": "Concise reference list of lesser-known Git and GitHub features, shortcuts, and workflow tricks.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "tinyhumansai/openhuman": {
       "full_name": "tinyhumansai/openhuman",
@@ -2244,7 +2244,7 @@
       "explanation": "Lightweight Rust/Tauri local-first agent harness built for efficiency, designed to run 500+ agents on a $10 VPS with MCP and second-brain support.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "tw93/Mole": {
       "full_name": "tw93/Mole",
@@ -2282,7 +2282,7 @@
       "explanation": "Open-source Mac and Windows system cleaner, app uninstaller, and disk analyzer offering both a fast CLI and native desktop apps.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "UnrealEngine/UnrealEngine": {
       "full_name": "UnrealEngine/UnrealEngine",
@@ -2299,7 +2299,7 @@
       "explanation": "Official Epic Games Unreal Engine C++ source code repository (requires agreeing to the Unreal Engine EULA, including royalty/seat terms where applicable).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "upstash/context7": {
       "full_name": "upstash/context7",
@@ -2321,7 +2321,7 @@
       "explanation": "MCP server and platform by Upstash that injects up-to-date, version-specific library documentation and code examples directly into AI agent context.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "vahapogut/antigravity-add-model": {
       "full_name": "vahapogut/antigravity-add-model",
@@ -2358,7 +2358,7 @@
       "explanation": "Proxy patch for Google Antigravity that intercepts internal Cloud Code API calls to plug in OpenAI, Claude, Ollama, Gemini, OpenRouter, or custom LLM providers.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "VaneAi888/vane-gpt-image-skills": {
       "full_name": "VaneAi888/vane-gpt-image-skills",
@@ -2375,7 +2375,7 @@
       "explanation": "Collection of 7 installable AI image-generation skills for GPT Image 2.6 (animated portrait stickers, cinematic posters, book cinema, red-packet covers, pet portraits, social graphics, and covers; docs mainly in Chinese with English README).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Vincentwei1021/anything2explainer": {
       "full_name": "Vincentwei1021/anything2explainer",
@@ -2411,7 +2411,7 @@
       "explanation": "Agent skill turning any topic, article, or document into a narrated black-canvas Remotion explainer video with TTS voiceover, subtitles, and chapter progress bars (PolyForm Noncommercial 1.0.0).",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "Vovy-AI/vovy-cli": {
       "full_name": "Vovy-AI/vovy-cli",
@@ -2437,7 +2437,7 @@
       "explanation": "MCP server and skill pack for Claude Code, Codex, Cursor, Cline, and Windsurf that turns vague requests into reviewable specs and flags destructive edits before running.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "vxcontrol/pentagi": {
       "full_name": "vxcontrol/pentagi",
@@ -2473,7 +2473,7 @@
       "explanation": "Self-hosted autonomous multi-agent system in Go/React designed to plan and execute complex penetration-testing tasks.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "walidboulanouar/freefall": {
       "full_name": "walidboulanouar/freefall",
@@ -2509,7 +2509,7 @@
       "explanation": "Open-source macOS voice-and-screen computer-use agent (Skydive alternative) that talks and clicks with any LLM provider and MCP.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     },
     "zai-org/GLM-5": {
       "full_name": "zai-org/GLM-5",
@@ -2531,7 +2531,7 @@
       "explanation": "Open-source GLM-5 model family (including GLM-5.4 on the Loop Transformer architecture) built for agentic engineering and long-horizon generalized coding tasks.",
       "added_at": "2026-12-29",
       "auto_categorized": false,
-      "unstarred": false
+      "unstarred": true
     }
   }
 }

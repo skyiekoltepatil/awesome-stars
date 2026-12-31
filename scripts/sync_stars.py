@@ -4,10 +4,11 @@
 Zero external dependencies (Python 3.9+ stdlib only).
 
 Usage:
-  python3 scripts/sync_stars.py                 # fetch live stars from GitHub API
+  python3 scripts/sync_stars.py                 # append-only: add new stars & refresh metadata, keep all past entries
   python3 scripts/sync_stars.py --check         # dry-run: report changes without writing
   python3 scripts/sync_stars.py --input f.jsonl # load stars from a JSONL snapshot
-  python3 scripts/sync_stars.py --prune         # remove unstarred repos from catalog.json
+  python3 scripts/sync_stars.py --sync-unstarred # opt-in: move repos not in GitHub Stars to Previously Starred
+  python3 scripts/sync_stars.py --prune         # opt-in: delete unstarred repos from catalog.json
 """
 
 from __future__ import annotations
@@ -186,24 +187,39 @@ def sync_catalog(
     fetched: list[dict[str, Any]],
     today: str,
     prune: bool = False,
+    sync_unstarred: bool = False,
 ) -> tuple[dict[str, Any], list[str], list[str]]:
+    """Merge live GitHub stars into the permanent catalog.
+
+    Append-only by default: GitHub Stars is treated as a temporary staging inbox.
+    Past catalog entries are ALWAYS kept active in their curated categories even after
+    being unstarred on GitHub. Duplicate owner/repo names are prevented case-insensitively.
+    """
     categories = catalog["categories"]
     valid_cat_ids = {c["id"] for c in categories}
     existing_repos: dict[str, dict[str, Any]] = catalog.get("repos", {})
+    existing_by_lower: dict[str, str] = {k.lower(): k for k in existing_repos}
 
-    fetched_map = {r["full_name"]: r for r in fetched}
+    # Deduplicate fetched stars case-insensitively as well
+    fetched_map: dict[str, dict[str, Any]] = {}
+    for r in fetched:
+        lk = r["full_name"].lower()
+        if lk not in fetched_map:
+            fetched_map[lk] = r
+
     added: list[str] = []
     removed: list[str] = []
-
     updated_repos: dict[str, dict[str, Any]] = {}
 
-    for full_name, fresh in fetched_map.items():
-        if full_name in existing_repos:
-            prev = existing_repos[full_name]
+    for lk, fresh in fetched_map.items():
+        if lk in existing_by_lower:
+            prev_key = existing_by_lower[lk]
+            prev = existing_repos[prev_key]
+            canonical_name = fresh["full_name"]
             cat_id = prev.get("category")
             if cat_id not in valid_cat_ids:
                 cat_id = categorize_repo(fresh, categories)
-            updated_repos[full_name] = {
+            updated_repos[canonical_name] = {
                 **fresh,
                 "category": cat_id,
                 "explanation": prev.get("explanation") or build_auto_explanation(fresh),
@@ -212,8 +228,9 @@ def sync_catalog(
                 "unstarred": False,
             }
         else:
+            canonical_name = fresh["full_name"]
             cat_id = categorize_repo(fresh, categories)
-            updated_repos[full_name] = {
+            updated_repos[canonical_name] = {
                 **fresh,
                 "category": cat_id,
                 "explanation": build_auto_explanation(fresh),
@@ -221,17 +238,24 @@ def sync_catalog(
                 "auto_categorized": True,
                 "unstarred": False,
             }
-            added.append(full_name)
+            added.append(canonical_name)
 
     for full_name, prev in existing_repos.items():
-        if full_name not in fetched_map:
-            if not prev.get("unstarred", False):
-                removed.append(full_name)
-            if not prune:
+        if full_name.lower() not in fetched_map:
+            if prune:
+                if not prev.get("unstarred", False):
+                    removed.append(full_name)
+                continue
+            if sync_unstarred:
+                if not prev.get("unstarred", False):
+                    removed.append(full_name)
                 updated_repos[full_name] = {
                     **prev,
                     "unstarred": True,
                 }
+            else:
+                # Permanent archive mode (default): keep every past entry active right where it lives
+                updated_repos[full_name] = dict(prev)
 
     new_catalog = {
         "owner": catalog["owner"],
@@ -364,12 +388,15 @@ def render_readme(catalog: dict[str, Any]) -> str:
     lines.append("How it works:")
     lines.append("")
     lines.append("1. [`scripts/sync_stars.py`](scripts/sync_stars.py) queries the public GitHub API for "
-                 f"`@{owner}`'s starred repositories (no extra dependencies — Python stdlib only).")
-    lines.append("2. Existing curated explanations and categories in [`data/catalog.json`](data/catalog.json) "
-                 "are always preserved while star counts, languages, licenses, and archive flags stay up to date.")
-    lines.append("3. Newly starred repos are auto-assigned to the closest category using keyword and topic scoring, "
-                 "flagged with `auto_categorized: true`, listed under **Recently Auto-Organized**, and added to that category's table.")
-    lines.append("4. Unstarred repos are kept in a collapsed **Previously Starred** section unless you pass `--prune`.")
+                 f"`@{owner}`'s starred repositories (Python stdlib only, zero extra dependencies).")
+    lines.append("2. **Append-only archive:** this repository is the permanent master list while GitHub Stars "
+                 "acts as a temporary staging inbox. Existing entries stay active in their curated categories "
+                 "even if you later unstar them on GitHub.")
+    lines.append("3. Newly starred repos are deduplicated case-insensitively (never added twice), assigned to the "
+                 "closest category using keyword/topic scoring, flagged with `auto_categorized: true`, and listed "
+                 "under **Recently Auto-Organized** until curated.")
+    lines.append("4. Use `--sync-unstarred` only if you explicitly want unstarred repos moved into **Previously Starred**, "
+                 "or `--prune` to delete them.")
     lines.append("")
     lines.append("Run locally at any time:")
     lines.append("")
@@ -386,7 +413,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description="Sync GitHub stars into catalog.json and README.md")
     parser.add_argument("--input", type=Path, help="Read starred repos from a local JSONL file instead of the API")
     parser.add_argument("--check", action="store_true", help="Dry run: print changes without modifying files")
-    parser.add_argument("--prune", action="store_true", help="Remove unstarred repos instead of archiving them")
+    parser.add_argument("--sync-unstarred", action="store_true", help="Opt-in: mark repos missing from GitHub Stars as unstarred")
+    parser.add_argument("--prune", action="store_true", help="Opt-in: remove unstarred repos instead of keeping them")
     parser.add_argument("--date", help="Override sync date (YYYY-MM-DD); defaults to UTC today")
     args = parser.parse_args()
 
@@ -399,7 +427,13 @@ def main() -> int:
         token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
         fetched = fetch_starred(catalog["owner"], token=token)
 
-    new_catalog, added, removed = sync_catalog(catalog, fetched, today=today, prune=args.prune)
+    new_catalog, added, removed = sync_catalog(
+        catalog,
+        fetched,
+        today=today,
+        prune=args.prune,
+        sync_unstarred=args.sync_unstarred,
+    )
 
     old_readme = README_PATH.read_text(encoding="utf-8") if README_PATH.exists() else ""
     new_readme = render_readme(new_catalog)

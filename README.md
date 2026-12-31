@@ -2,7 +2,7 @@
 
 A curated, automatically organized catalog of every GitHub repository starred by [@skyiekoltepatil](https://github.com/skyiekoltepatil), with plain-English explanations, metadata, and automatic daily syncing when new repos are starred.
 
-**83 starred repositories** across **9 categories** · Last synced: `2026-12-31`
+**84 starred repositories** across **9 categories** · Last synced: `2026-12-31`
 
 > **Note:** This repo stores an organized list and structured JSON catalog ([`data/catalog.json`](data/catalog.json)) rather than vendoring or submoduling upstream repositories.
 
@@ -10,7 +10,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 
 - [AI Coding Agents and Harnesses](#ai-coding-agents-and-harnesses) (10)
 - [Agent Skills, Plugins and Workflows](#agent-skills-plugins-and-workflows) (12)
-- [MCP Servers, Browser, Search and Audit Tools](#mcp-servers-browser-search-and-audit-tools) (6)
+- [MCP Servers, Browser, Search and Audit Tools](#mcp-servers-browser-search-and-audit-tools) (7)
 - [Design Systems, Frontend and UI Engineering](#design-systems-frontend-and-ui-engineering) (13)
 - [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (19)
 - [Voice, Speech and Desktop AI Assistants](#voice-speech-and-desktop-ai-assistants) (5)
@@ -64,6 +64,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) · [site](https://agent-reach.ai) | Single zero-fee CLI that lets AI agents read and search Twitter/X, Reddit, YouTube, GitHub, Bilibili, and XiaoHongShu without paid platform API keys. | Python | 132k | MIT |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Agentic social search skill that researches topics across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, and 15+ other recent sources. | Python | 89.2k | MIT |
 | [upstash/context7](https://github.com/upstash/context7) · [site](https://context7.com) | MCP server and platform by Upstash that injects up-to-date, version-specific library documentation and code examples directly into AI agent context. | TypeScript | 67.2k | MIT |
+| [h4ckf0r0day/obscura](https://github.com/h4ckf0r0day/obscura) · [site](https://obscura.sh) | Open-source (Apache-2.0) Rust headless browser engine for AI agents and web scraping that executes JS via V8, exposes a CDP endpoint for Puppeteer/Playwright, and renders screenshots/PDFs natively without Chromium. | Rust | 47.2k | Apache-2.0 |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) · [site](https://www.npmjs.com/package/@playwright/mcp) | Official Playwright MCP server giving LLMs browser automation via structured accessibility snapshots without relying on screenshots or vision-tuned models. | TypeScript | 41.7k | Apache-2.0 |
 | [activepieces/activepieces](https://github.com/activepieces/activepieces) · [site](https://www.activepieces.com) | Open-source AI workflow automation platform (n8n alternative) bundling roughly 400 MCP servers so AI agents can connect to external apps and automate workflows. | TypeScript | 26.4k | Custom |
 | [AgriciDaniel/jev-seo](https://github.com/AgriciDaniel/jev-seo) · [site](https://skool.com/ai-marketing-hub-pro) | Python tool that runs a live SEO audit on any website from a single homepage URL and outputs PDF, XLSX, and Markdown reports. | Python | 1.1k | MIT |

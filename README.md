@@ -2,22 +2,33 @@
 
 A curated, automatically organized catalog of every GitHub repository starred by [@skyiekoltepatil](https://github.com/skyiekoltepatil), with plain-English explanations, metadata, and automatic daily syncing when new repos are starred.
 
-**84 starred repositories** across **9 categories** · Last synced: `2026-12-31`
+**89 starred repositories** across **9 categories** · Last synced: `2027-01-02`
 
 > **Note:** This repo stores an organized list and structured JSON catalog ([`data/catalog.json`](data/catalog.json)) rather than vendoring or submoduling upstream repositories.
 
 ## Contents
 
+- [Recently Auto-Organized](#recently-auto-organized) (5)
 - [AI Coding Agents and Harnesses](#ai-coding-agents-and-harnesses) (10)
 - [Agent Skills, Plugins and Workflows](#agent-skills-plugins-and-workflows) (11)
 - [MCP Servers, Browser, Search and Audit Tools](#mcp-servers-browser-search-and-audit-tools) (7)
 - [Design Systems, Frontend and UI Engineering](#design-systems-frontend-and-ui-engineering) (13)
-- [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (19)
+- [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (20)
 - [Voice, Speech and Desktop AI Assistants](#voice-speech-and-desktop-ai-assistants) (5)
-- [Security, Guardrails and OSINT](#security-guardrails-and-osint) (7)
+- [Security, Guardrails and OSINT](#security-guardrails-and-osint) (8)
 - [Desktop, OS and System Utilities](#desktop-os-and-system-utilities) (5)
-- [Learning, Curated Lists and Reference](#learning-curated-lists-and-reference) (7)
+- [Learning, Curated Lists and Reference](#learning-curated-lists-and-reference) (10)
 - [Auto-Sync and Organization](#auto-sync-and-organization)
+
+## Recently Auto-Organized
+
+These newly starred repositories were detected automatically and placed into their best-matching category below. Edit their `explanation` or `category` in `data/catalog.json` (and set `auto_categorized` to `false`) to lock in custom notes.
+
+- [usestrix/strix](https://github.com/usestrix/strix) → **Security, Guardrails and OSINT** (added `2027-01-02`)
+- [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) → **Learning, Curated Lists and Reference** (added `2027-01-02`)
+- [lakshya1282/design-studio](https://github.com/lakshya1282/design-studio) → **Learning, Curated Lists and Reference** (added `2027-01-02`)
+- [DanielOu1208/ocb](https://github.com/DanielOu1208/ocb) → **Learning, Curated Lists and Reference** (added `2027-01-02`)
+- [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) → **3D, Video, Image and Game Engines** (added `2027-01-02`)
 
 ## AI Coding Agents and Harnesses
 
@@ -101,6 +112,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage) · [site](https://openmontage.video/) | Open-source agentic video production pipeline that turns plain-language prompts into full videos—covering scripting, animation, voiceovers, editing, and rendering. | Python | 92.3k | AGPL-3.0 |
 | [remotion-dev/remotion](https://github.com/remotion-dev/remotion) · [site](https://remotion.dev) | Foundational React framework for programmatic videos, data-driven animations, and automated media pipelines using web tech (includes remote MCP at remotion.dev/mcp; company license applies above size limits). | TypeScript | 82.7k | Custom |
 | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) · [site](https://www.mcp-for-blender.com/) | Community Model Context Protocol (MCP) bridge letting LLMs control Blender 3D via Python scripts, scene inspection, and asset workflows (GPL-3.0). | Python | 42.9k | GPL-3.0 |
+| [Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) · [site](https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai) | Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed. | JavaScript | 41.3k | MIT |
 | [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [site](https://lemomo-ai.github.io/lemo-opuscar/) | Programmable filmmaking style toolbox offering 99 code-built cinematic styles without generative video models (CC BY-NC 4.0 for docs/skill). | JavaScript | 34.9k | Custom |
 | [jub0t/Concat](https://github.com/jub0t/Concat) · [site](https://concatapp.com) | Offline-first open-source CapCut alternative written in Rust with FFmpeg and built-in MCP support for automated video editing and voice workflows. | Rust | 31.1k | AGPL-3.0 |
 | [getopenscreen/openscreen](https://github.com/getopenscreen/openscreen) · [site](https://getopenscreen.com/) | Free, GPU-accelerated open-source screen recorder and product demo studio (Screen Studio alternative) with motion blur, annotations, zero watermarks, and 7 agent plugin skills. | TypeScript | 10.3k | MIT |
@@ -134,6 +146,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | --- | --- | :---: | :---: | :---: |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) · [site](https://sherlockproject.org) | Classic Python OSINT CLI that searches hundreds of social networks to hunt down accounts matching a given username. | Python | 125k | MIT |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare's coding-agent skill for multi-phase security audits producing independently verified, machine-readable findings. | JavaScript | 91.5k | MIT |
+| [usestrix/strix](https://github.com/usestrix/strix) · [site](https://strix.ai) | Open-source AI penetration testing tool to find and fix your app’s vulnerabilities. | Python | 83.9k | Apache-2.0 |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · [site](https://elementalsouls.github.io/Claude-BugHunter/) | Self-contained Claude Code skill bundle for authorized bug hunting and external red-team work—88 skills, 17 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, enterprise attack matrices, and a HackerOne MCP server. | Python | 41.5k | MIT |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · [site](https://pentagi.com) | Self-hosted autonomous multi-agent system in Go/React designed to plan and execute complex penetration-testing tasks. | Go | 37.3k | MIT |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [site](https://docs.nvidia.com/skills/scanning-agent-skills) | NVIDIA's security scanner for AI agent skills—detects vulnerabilities, malicious patterns, prompt injection, data exfiltration, and supply-chain risks before installing skills. | Python | 31.4k | Apache-2.0 |
@@ -162,9 +175,12 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · [site](https://free-for.dev/) | Large community directory of SaaS, PaaS, and IaaS products offering generous free tiers for developers and DevOps engineers. | HTML | 147k | — |
 | [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) · [site](http://git.io/sheet) | Concise reference list of lesser-known Git and GitHub features, shortcuts, and workflow tricks. | — | 61.3k | MIT |
 | [academic/awesome-datascience](https://github.com/academic/awesome-datascience) | Awesome-list roadmap of data science, machine learning, analytics, and deep learning learning resources and tools. | — | 30.4k | MIT |
+| [pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers) · [site](https://pierridotite.github.io/explore-compile-replay/) | AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs. | Python | 6.0k | MIT |
 | [TheAlgorithms/TheAlgorithms.github.io](https://github.com/TheAlgorithms/TheAlgorithms.github.io) · [site](https://thealgorithms.github.io/index-old.html) *(archived)* | Archived legacy website repo for The Algorithms (replaced by `the-algorithms.com`). | HTML | 1.2k | MIT |
 | [rust-lang/crates.io-index](https://github.com/rust-lang/crates.io-index) | Official Git registry index backing Rust's `crates.io` package ecosystem. | Tcl | 771 | — |
 | [Aadiii00/hackathon-tools](https://github.com/Aadiii00/hackathon-tools) | Curated list of 80+ free-tier hackathon tools covering AI IDEs, UI generators, full-stack backends, auth/DBs, APIs, hosting, pitch decks, and student perks. | — | 635 | — |
+| [DanielOu1208/ocb](https://github.com/DanielOu1208/ocb) | OpenCode's terminal app, rewritten in Blood. Unofficial and experimental. | Shell | 58 | MIT |
+| [lakshya1282/design-studio](https://github.com/lakshya1282/design-studio) · [site](https://design-studio-nu-five.vercel.app) | HTML project. (Auto-added from stars — refine explanation when convenient.) | HTML | 12 | — |
 
 <details>
 <summary><strong>Previously Starred (1)</strong></summary>

@@ -2,14 +2,14 @@
 
 A curated, automatically organized catalog of every GitHub repository starred by [@skyiekoltepatil](https://github.com/skyiekoltepatil), with plain-English explanations, metadata, and automatic daily syncing when new repos are starred.
 
-**84 starred repositories** across **9 categories** · Last synced: `2026-12-31`
+**83 starred repositories** across **9 categories** · Last synced: `2026-12-31`
 
 > **Note:** This repo stores an organized list and structured JSON catalog ([`data/catalog.json`](data/catalog.json)) rather than vendoring or submoduling upstream repositories.
 
 ## Contents
 
 - [AI Coding Agents and Harnesses](#ai-coding-agents-and-harnesses) (10)
-- [Agent Skills, Plugins and Workflows](#agent-skills-plugins-and-workflows) (12)
+- [Agent Skills, Plugins and Workflows](#agent-skills-plugins-and-workflows) (11)
 - [MCP Servers, Browser, Search and Audit Tools](#mcp-servers-browser-search-and-audit-tools) (7)
 - [Design Systems, Frontend and UI Engineering](#design-systems-frontend-and-ui-engineering) (13)
 - [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (19)
@@ -53,7 +53,6 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | Official Remotion Agent Skills pack (14 skills) covering creation, captions, maps, markup, multimedia, rendering, SaaS integration, Studio, and upgrades. | TypeScript | 10.7k | Custom |
 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) · [site](https://fastanything.com) | Fast Anything is an open-source (MIT or Apache-2.0) CLI profiler and code optimizer that benchmarks a command you run, tries changes in a private project copy, and surfaces the winning diff as an MCP server and Claude Code/Codex plugin for AI coding agents. | Rust | 8.8k | Apache-2.0 |
 | [ChristianDiBratto25/hattip-linkedin-os](https://github.com/ChristianDiBratto25/hattip-linkedin-os) | Local-first LinkedIn strategy and writing system for Claude/Claude Code that interviews founders, builds a content strategy, and helps draft posts. | Python | 211 | MIT |
-| [Vovy-AI/vovy-cli](https://github.com/Vovy-AI/vovy-cli) · [site](https://www.vovy.ai/go) | MCP server and skill pack for Claude Code, Codex, Cursor, Cline, and Windsurf that turns vague requests into reviewable specs and flags destructive edits before running. | TypeScript | 3 | MIT |
 
 ## MCP Servers, Browser, Search and Audit Tools
 

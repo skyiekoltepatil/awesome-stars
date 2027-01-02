@@ -2,7 +2,7 @@
 
 A curated, automatically organized catalog of every GitHub repository starred by [@skyiekoltepatil](https://github.com/skyiekoltepatil), with plain-English explanations, metadata, and automatic daily syncing when new repos are starred.
 
-**83 starred repositories** across **9 categories** · Last synced: `2026-12-31`
+**84 starred repositories** across **9 categories** · Last synced: `2026-12-31`
 
 > **Note:** This repo stores an organized list and structured JSON catalog ([`data/catalog.json`](data/catalog.json)) rather than vendoring or submoduling upstream repositories.
 
@@ -14,7 +14,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 - [Design Systems, Frontend and UI Engineering](#design-systems-frontend-and-ui-engineering) (13)
 - [3D, Video, Image and Game Engines](#3d-video-image-and-game-engines) (19)
 - [Voice, Speech and Desktop AI Assistants](#voice-speech-and-desktop-ai-assistants) (5)
-- [Security, Guardrails and OSINT](#security-guardrails-and-osint) (6)
+- [Security, Guardrails and OSINT](#security-guardrails-and-osint) (7)
 - [Desktop, OS and System Utilities](#desktop-os-and-system-utilities) (5)
 - [Learning, Curated Lists and Reference](#learning-curated-lists-and-reference) (7)
 - [Auto-Sync and Organization](#auto-sync-and-organization)
@@ -134,6 +134,7 @@ A curated, automatically organized catalog of every GitHub repository starred by
 | --- | --- | :---: | :---: | :---: |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) · [site](https://sherlockproject.org) | Classic Python OSINT CLI that searches hundreds of social networks to hunt down accounts matching a given username. | Python | 125k | MIT |
 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Cloudflare's coding-agent skill for multi-phase security audits producing independently verified, machine-readable findings. | JavaScript | 91.5k | MIT |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) · [site](https://elementalsouls.github.io/Claude-BugHunter/) | Self-contained Claude Code skill bundle for authorized bug hunting and external red-team work—88 skills, 17 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, enterprise attack matrices, and a HackerOne MCP server. | Python | 41.5k | MIT |
 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) · [site](https://pentagi.com) | Self-hosted autonomous multi-agent system in Go/React designed to plan and execute complex penetration-testing tasks. | Go | 37.3k | MIT |
 | [NVIDIA/SkillSpector](https://github.com/NVIDIA/SkillSpector) · [site](https://docs.nvidia.com/skills/scanning-agent-skills) | NVIDIA's security scanner for AI agent skills—detects vulnerabilities, malicious patterns, prompt injection, data exfiltration, and supply-chain risks before installing skills. | Python | 31.4k | Apache-2.0 |
 | [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) · [site](https://ccsafetynet.com) | Guardrail hook that intercepts destructive Git/filesystem commands and sensitive-file reads before AI agents execute them across Claude Code, Codex, Cursor, Antigravity CLI, and 14+ more tools. | TypeScript | 2.3k | MIT |

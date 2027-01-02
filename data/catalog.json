@@ -2506,6 +2506,38 @@
       "added_at": "2026-12-29",
       "auto_categorized": false,
       "unstarred": false
+    },
+    "elementalsouls/Claude-BugHunter": {
+      "full_name": "elementalsouls/Claude-BugHunter",
+      "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "language": "Python",
+      "topics": [
+        "ai-security",
+        "anthropic",
+        "application-security",
+        "bug-bounty",
+        "claude",
+        "claude-code",
+        "claude-skills",
+        "ethical-hacking",
+        "hackerone",
+        "offensive-security",
+        "pentesting",
+        "red-team",
+        "security-tools",
+        "web-security"
+      ],
+      "stargazers_count": 41488,
+      "archived": false,
+      "updated_at": "2027-01-02T00:29:33Z",
+      "homepage": "https://elementalsouls.github.io/Claude-BugHunter/",
+      "license": "MIT",
+      "category": "security-guardrails-osint",
+      "explanation": "Self-contained Claude Code skill bundle for authorized bug hunting and external red-team work—88 skills, 17 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, enterprise attack matrices, and a HackerOne MCP server.",
+      "added_at": "2027-01-02",
+      "auto_categorized": false,
+      "unstarred": false
     }
   }
 }
